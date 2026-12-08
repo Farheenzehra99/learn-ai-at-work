@@ -1,0 +1,26 @@
+INVOICES SHEET:
+-----------
+Header row (1): invoice_no, customer_id, customer, invoice_date, due_date, amount_open, days_overdue, age_band
+Data rows sorted by days_overdue oldest first
+Auto filter enabled on header row
+
+Summary SHEET:
+-----------
+Row 1: Age Band | Total Amount | Count
+Row 2: 61-90 | =SUMIF(Invoices!H$2:H$[last_row],"61-90",Invoices!F$2:F$[last_row]) | =COUNTIF(Invoices!H$2:H$[last_row],"61-90")
+Row 3: 31-60 | =SUMIF(Invoices!H$2:H$[last_row],"31-60",Invoices!F$2:F$[last_row]) | =COUNTIF(Invoices!H$2:H$[last_row],"31-60")
+Row 4: 1-30 | =SUMIF(Invoices!H$2:H$[last_row],"1-30",Invoices!F$2:F$[last_row]) | =COUNTIF(Invoices!H$2:H$[last_row],"1-30")
+Row 5: not yet due | =SUMIF(Invoices!H$2:H$[last_row],"not yet due",Invoices!F$2:F$[last_row]) | =COUNTIF(Invoices!H$2:H$[last_row],"not yet due")
+Row 6: disputed | =SUMIF(Invoices!H$2:H$[last_row],"disputed",Invoices!F$2:F$[last_row]) | =COUNTIF(Invoices!H$2:H$[last_row],"disputed")
+Row 7: Grand Total | =SUM(F2:F6) | 
+
+Customer rows starting from row 9:
+Row 9: Customer | Total Amount Open | Oldest Days Overdue
+[One row per customer with their total and oldest days_overdue]
+Row [n]: Grand Total (Customers) | =SUM(B9:B[last_customer_row])
+
+Grand total cells:
+- Age band totals: F2:F6
+- Grand total (age bands): F7
+- Customer totals: column B, rows 9 to last customer row
+- Customer grand total: column B of the grand total row

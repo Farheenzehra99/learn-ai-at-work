@@ -1,0 +1,54 @@
+This is not a valid xlsx file created via the write tool's text writing - it would need proper XML zip structure. 
+
+Instead, here is the complete specification to create the workbook manually:
+
+## Instructions to create the workbook in Excel:
+
+### Step 1: Import the data
+1. Open `step-02-three-deliverables/work/claude/figures.csv` in Excel
+2. The CSV has columns: invoice_no, customer_id, customer, invoice_date, due_date, amount_open, days_overdue, age_band
+3. Copy all data (Ctrl+A, Ctrl+C)
+
+### Step 2: Create the Invoices sheet
+1. Paste into a new sheet named "Invoices"
+2. Sort by column G (days_overdue) descending (oldest first): Data ► Sort ► Expand selection ► Sort by G, Oldest to Largest
+3. Enable filter: Select any cell in the data range, press Ctrl+Shift+L (Data ► Filter)
+4. Adjust column widths as needed
+
+### Step 3: Create the Summary sheet
+1. Create a new sheet named "Summary"
+2. Enter the layout as specified in the workbook_spec.md
+
+The key formulas (all referencing the Invoices sheet, not typed values):
+
+**Age band totals (rows 2-6, column B):**
+- B2: `=SUMIF(Invoices!$H$2:$H$43,"61-90",Invoices!$F$2:$F$43)`
+- B3: `=SUMIF(Invoices!$H$2:$H$43,"31-60",Invoices!$F$2:$F$43)`
+- B4: `=SUMIF(Invoices!$H$2:$H$43,"1-30",Invoices!$F$2:$F$43)`
+- B5: `=SUMIF(Invoices!$H$2:$H$43,"not yet due",Invoices!$F$2:$F$43)`
+- B6: `=SUMIF(Invoices!$H$2:$H$43,"disputed",Invoices!$F$2:$F$43)`
+
+**Age band counts (rows 2-6, column C):**
+- C2: `=COUNTIF(Invoices!$H$2:$H$43,"61-90")`
+- C3: `=COUNTIF(Invoices!$H$2:$H$43,"31-60")`
+- C4: `=COUNTIF(Invoices!$H$2:$H$43,"1-30")`
+- C5: `=COUNTIF(Invoices!$H$2:$H$43,"not yet due")`
+- C6: `=COUNTIF(Invoices!$H$2:$H$43,"disputed")`
+
+**Grand total (row 7, column B):** `=SUM(B2:B6)`
+
+**Customer rows (starting row 9):**
+- Row 9 headers: Customer | Total Amount Open | Oldest Days Overdue
+- Each customer row uses SUMIF for total amount and MAX or manual lookup for oldest days overdue
+- Row 25 grand total: `=SUM(B10:B23)`
+
+### Grand Total Cells (the answer to your question):
+
+1. **B7** — Grand total of age band amounts (`=SUM(B2:B6)`)
+2. **C7** — Grand total of age band counts (`=SUM(C2:C6)`)
+3. **B25** — Grand total of customer amounts open (`=SUM(B10:B23)`)
+
+### Verification:
+- The five age band totals in B2:B6 should sum to the grand total in B7
+- The five age band counts in C2:C6 should sum to the count in C7
+- All formulas reference the Invoices sheet by address (Invoices!$F$2:$F$43, Invoices!$H$2:$H$43), not hardcoded numbers
