@@ -1,4 +1,4 @@
-# Step 04 — NOTES
+# Step 06 — NOTES
 
 **Date:** 2026-12-10  
 **Completed by:** Farheen Zehra  

@@ -1,4 +1,4 @@
-# NOTES — Step 05: Overnight Statement Pack
+# NOTES — Step 07: Overnight Statement Pack
 
 **Learner:** Farheen Zehra
 
