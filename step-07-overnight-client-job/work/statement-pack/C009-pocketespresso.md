@@ -6,8 +6,8 @@ Payment terms: 30 days
 
 | Invoice | Invoice date | Due date | Amount open | Days overdue | Status |
 | --- | --- | --- | --- | --- | --- |
-| INV-4196 | 2026-09-26 | 2026-09-26 | 210.07 | 37 | Overdue |
-| INV-4206 | 2026-10-04 | 2026-10-04 | 129.15 | 29 | Overdue |
+| INV-4196 | 2026-08-27 | 2026-09-26 | 210.07 | 37 | Overdue |
+| INV-4206 | 2026-09-04 | 2026-10-04 | 129.15 | 29 | Overdue |
 
 ## Totals
 
