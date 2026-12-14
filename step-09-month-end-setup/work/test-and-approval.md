@@ -111,12 +111,12 @@ Two things are not shown in the pasted reply: that the thread read `instructions
 # Approval
 
 **Approval: Copperleaf month-end setup**
-**Files covered (all under `step-07-month-end-setup/work/month-end/`):**
+**Files covered (all under `step-09-month-end-setup/work/month-end/`):**
 1. `instructions.md`
 2. `build_report.py`
 3. `corrections.csv` (header + the PAY-9037 row confirmed 2026-11-02)
 4. `skill/copperleaf-month-end/SKILL.md`
 
-**Approved by:** Rosa, Finance Manager, on **2026-12-06**
+**Approved by:** Rosa, Finance Manager, on **2026-12-15**
 **Scope:** building and checking the month-end receivables report only. **Any change to these four files needs a new approval naming the new version.** The setup never sends; I release any customer message myself after reading the draft.
 **Tests relied on:** Test 1 (figures vs step 02), Test 2 (§4.1 hold list), correction rerun (instruction 6 deltas only), skill fresh-thread same result.
