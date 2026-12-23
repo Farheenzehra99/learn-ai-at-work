@@ -2,7 +2,7 @@
 
 **Plan:** `work/4d-plan.md` (committed before the run)  
 **Run output:** `work/reminder-list.md`  
-**Filled by:** me (learner), 2026-12-06
+**Filled by:** me (learner), 2026-12-10
 
 | Plan line (short) | What the run actually did | Kept? | What I'd change |
 | --- | --- | --- | --- |
