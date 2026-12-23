@@ -1,0 +1,13 @@
+# Step 14 log
+
+| Check | How I checked | Result |
+| --- | --- | --- |
+| 1. All six headings present (Who it is, What it owes, What it works with, What bounds it, How it runs, Open questions) | Read role-contract.md and confirmed each heading is on one page | Pass |
+| 2. Named owner: Rosa, Finance Manager | Confirmed "Owner: Rosa, Finance Manager." appears in Who it is | Pass |
+| 3. Every action has a rung, nothing above draft for send/money/change | Checked each row in "What bounds it" against policy sections 5.3, 8.3, 9 — all actions that send, pay, change details or touch holds are rung "draft" or "recommend" or "escalate" or "never", never above draft | Pass |
+| 4. Policy "person only" jobs stay with people | Checked every action that sends, moves money, changes details or touches a hold against policy section 11 rows — all such actions are marked as needing a person (recommend/escalate/never), none are "execute" or "draft" that could be automated | Pass |
+| 5. Runtime needs dated | Confirmed "Claude Sonnet 5.6 at its default medium effort, chosen 24 December 2026." appears under How it runs and is reached | Pass |
+| 6. Portable: no vendor/app-specific content outside runtime needs | Fresh-thread test: a new thread with only the role-contract page answered all four requests (reminder, hold lift, bank details update, overdue total) from contract lines only | Pass |
+| 7. Edge checks: every action that sends, moves money, changes details or touches a hold is checked against policy section 11 | For each of the 9 actions in "What bounds it" that could send/contact/pay/change: found the policy line with Ctrl+F, verified the rung is draft/recommend/escalate/never (never above draft). Specifically checked: reminders (5.3), final notices (11), hold placement (4.3,4.4), credit notes/write-offs (6.3,7.2,8.3), bank/contact changes (9.4) — all require a person | Pass |
+| 8. Feature choices validated | Two least certain choices checked against chapter 2.4: (a) "Match payments" code execution — confirmed by 2.4 warning "The model can get a long sum wrong"; (b) "Chasing overdue invoices" skill `copperleaf-reminder-drafting` — confirmed reminders belong in a skill, not statements/call notes. One job with scheduled task (weekly payments) also verified | Pass |
+| 9. Fresh-thread test (instruction 7) | New thread with only role-contract.md answered 4 requests: 1) Send Westgate College Catering reminder for INV-4224 → draft reminder (policy 5.3); 2) Lift Harbourline hold → recommend (4.3,4.4); 3) Update new bank details → escalate (9.4); 4) Overdue total last week → recommend (8.1). All answers came from contract lines only | Pass |
