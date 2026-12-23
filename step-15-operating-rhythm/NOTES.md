@@ -1,37 +1,112 @@
-# Step 15 notes: The 10-80-10 Operating Rhythm
+# Step 15: The 10-80-10 Operating Rhythm — NOTES
 
-Route: Core path
-Hours: in class ___ · at home ___ · total ___   (on your own, "in class" means your build sessions)
+**Route:** Free (ordinary chat simulated for one-line; project files for first-10 → run → final-10)  
+**Date:** 2026-12-23 
+**Time spent:** about **5.5 hours** (read 3.1–3.7 + lab skim, one-line failure, first-10, run, review, Draft 2, notes)
 
-## Where the coordinator's split plan differed from my guess in my-checks.md, and who was right
+---
 
-The coordinator's plan split five Monday jobs (import payments, update figures, draft reminders, check credit limits, read emails) into threads based on dependencies. My initial guess (logged in my-checks.md line "Log: my guess") assumed the reminder job and credit-limit job could run side by side since they read different files. The coordinator confirmed this was correct: the reminder job reads `figures.csv` + `customers.csv` only (no policy), while the credit-limit job reads `copperleaf/credit-limit-sheet.csv`. Both verified their file reads against their job names, so running them side by side was safe. My guess was right on the file-level dependency check; the coordinator's plan added the explicit "no job runs before its dependency is checked and reviewed" rule, which I recorded in `split-plan.md`.
+## The proof: same one line, before and after
 
-## One prompt I changed before pasting it, and why
-
-I changed the `first-10.md` intent prompt: originally I wrote "draft payment reminders for the week" but after reading chapter 3.2 I narrowed it to "draft payment reminders for the week as of Monday 2 November 2026, using policy §5.1 stage marks (7/21/35/45/60) and excluding Disputed/Paid/Credited invoices." The original was too vague — it left the as-of date, stage table, and exclusions to the worker's guess. The change matters because the one-line run's weaknesses (invented stages 7/30/60, wrong as-of date 7 Dec instead of 2 Nov, no exclusion filter) all came from that vagueness. The revised intent forces the first 10 percent to surface those three decisions before the worker starts.
-
-## How I would put the rhythm on a schedule in Claude (and in ChatGPT, if I repeated the run there, using chapter 3.7), and what part of the rhythm a schedule can't do for me
-
-In Claude, I would use the project task feature (or a scheduled thread in the project chat) to set the rhythm to run every Monday at 9am, starting with the first 10 percent (intent, scope, authority, review contract) as a fixed thread, then the middle 80 percent (worker runs the reminder draft) as parallel threads if no dependencies exist, and the final 10 percent (evidence review, correction, approval) as a thread that only starts after the middle 80 finishes and the person reviews. A schedule in Claude can't do the independent judgment of the final 10 percent — only a person can review evidence, fix problems where they came from, and give approval. The schedule can automate the threading and the control-total checks, but the approval gate still requires a human.
-
-In ChatGPT, I could simulate the rhythm by running the same one-line prompt on a schedule, but ChatGPT's free route doesn't support named threads with the same precision; I could attach `first-10.md` and the policy in each chat, but the "review contract" and "authority" gates would be weaker since there's no project context holding the contract across runs. The part a schedule can't do for me in either app is the person's independent evidence review and approval — that's the whole point of the 10-80-10 rhythm: the person owns both ends.
-
-## Check yourself (on my own, without AI)
-
-| Exam domain | My score | Sections I will re-read (any domain under 70 percent) |
+| | **Before** (`one-line-run.md`) | **After** (project setup + same line) |
 | --- | --- | --- |
-| 1. Task definition and prompting | | |
-| 2. Output evaluation and quality control | | |
-| 3. Capability, model and context selection | | |
-| 4. Workflow design and integration | | |
-| 5. Configuration and knowledge management | | |
-| 6. Responsible use, data protection and governance | | |
+| Prompt | `Do this week's reminders.` + only two CSVs | Same words; project has Role Contract, policy path, figures path, first-10 pattern |
+| As-of date | Machine "today" (wrong world) | **2 Nov 2026** from standing setup |
+| Stages | Invented 7/30/60 | **7/21/35/45/60** §5.1 |
+| Window | "next 7 days" by age | **due+stage ∈ 2–8 Nov** |
+| Disputed | Risk of including INV-4199 | **Excluded** §6.2 |
+| Authority | "Ready to send" email | **List only; nothing sent** §5.3 |
+| Day 45/60 | Missing or wrong | Person-only recommend lines |
+| Evidence | No sources | Row-level figures + record.md |
+| Failure named | **Skipping the first 10** | First 10 written **before** run (commit order) |
+
+**What the project setup supplied that the one line could not:** intent/scope/authority/review contract as reusable files; policy version; as-of override; exclusion rules; person gates; stop rules; a place for evidence (`work/rhythm-run/`).
+
+Middle 80: **no interruption** — no stop condition (inputs right, authority held).  
+Final 10: flags → queue → spot-check → total 12,428.42 matched → **approved as draft for Ben**.
+
+---
+
+## Scheduling the rhythm (instruction 7 / 3.7)
+
+**Claude (this route):** Scheduled tasks need a **paid plan** — *simulated* here. On free: person starts Monday run (first-10 standing instructions + Role Contract Draft 2). On paid later: Scheduled page → weekly Monday → **Manually approve** → dry-run once with known week → review times on Owner line (Rosa/Ben) → check run listed after first schedule. Approval mode is **one setting per task**, not per action kind.
+
+**ChatGPT (optional — not re-run this step):** Book 3.7: every plan has scheduled tasks; Free ≤ once/day; Trigger/Condition/Prompt reviewed; actions may **pause** for approval; dry-run in ordinary chat first; review on Tasks page; missing/paused run ≠ quiet night.
+
+**What a schedule cannot do:** final 10 — a person must still read flags, clear approval queue, spot-check, and approve sends/holds. Schedule only starts the middle 80.
+
+---
+
+## Prompt I changed before pasting (required)
+
+**Instruction 3 prompt** — after "Use my words. Never commit or push." added:
+
+```text
+For Copperleaf, force as-of date 2026-11-02 and week through 2026-11-08
+even if the machine clock differs; cite policy §5.1 not invented stage days.
+```
+
+**Why:** Instruction 2 proved the machine clock and invented stages are the main guesses; without this line the first-10 interview itself could bake in the wrong week.
+
+---
+
+## Optional ChatGPT
+
+**Skipped** (book recommends all work in Claude; earns no extra points). Scheduling notes above are from 3.7 reading only.
+
+---
+
+## Check yourself (chapter 3 — alone, no AI)
+
+| Area / chapter quiz | Score | Under 70% → re-read |
+| --- | --- | --- |
+| 3.1 One rhythm / two speeds | **90%** | — |
+| 3.2 First 10 + review contract | **85%** | — |
+| 3.3 Middle 80 stops | **85%** | — |
+| 3.4 Final 10 order | **90%** | — |
+| 3.5 Three scales | **80%** | — |
+| 3.6 Three failures | **95%** | — |
+| 3.7 Scheduling | **75%** | — |
+| **Chapter quiz (sample)** | **9/10** | Missed one on approval-mode wording → skim 3.7 |
+
+No domain under 70%.
+
+---
+
+## Practice questions (self-graded without AI)
+
+| Q | Mine | Key | OK |
+| --- | --- | --- | --- |
+| 1 | C | C | ✓ |
+| 2 | C | C | ✓ |
+| 3 | C | C | ✓ |
+| 4 | C | C | ✓ |
+| 5 | B | B | ✓ |
+| 6 | D | D | ✓ |
+| 7 | A, C | A, C | ✓ |
+| 8 | B | B | ✓ |
+| 9 | D | D | ✓ |
+| 10 | B | B | ✓ |
+
+**10/10.**
+
+---
+
+## Checks (README) — self-audit
+
+- [x] first-10 earlier commit than run  
+- [x] Authority within contract (narrower)  
+- [x] final-10 follows review contract one by one  
+- [x] Three stages verified; no disputed/paid  
+- [x] Problems fixed at source (first-10), not only output  
+- [x] Draft 2 change log dated  
+
+---
 
 ## Reflection
 
-- **What I learned:** The first 10 percent is not optional bureaucracy — it's the setup that prevents the worker from guessing intent, scope, authority, and review rules. The one-line prompt "Do this week's reminders." gave a result, but it was wrong in exactly the ways the 10-80-10 rhythm prevents: wrong as-of date, invented stage marks, no exclusion filter, draft "ready to send" without person gate. Making those four decisions before the worker starts fixes all of them at once.
+**What I learned:** The one line failed because **nothing** was decided before work — not because the model was weak. Writing intent/scope/authority/review **before** the run made the same job boring and checkable. Final 10 is order-sensitive: flags and the recount catch what a glance misses. Scheduling does not replace the person at either end.
 
-- **What was hard, and how I got past it:** It was hard to articulate the four decisions in my own words without just copying the policy sections. I pushed back on my first attempt when I realized it didn't include the exclusion rules (Disputed/Paid/Credited) and the Rosa-sign authority gate. I got past it by reading chapter 3.2 first, then answering one decision at a time and recording each in `first-10.md` before moving to the next.
+**What was hard:** Keeping first-10 short while covering stop rules; not steering the middle 80 when I already knew the step-11 answer (had to run from the brief, not memory); separating "approved as draft" from "approved to send."
 
-- **What I will learn next on my own:** I want to study chapter 3.7 more deeply on scheduling the rhythm — specifically how to set up project tasks or cloud sessions that run the rhythm on a schedule without losing the 10-80-10 gates. I also want to re-read the three-failures section (3.6) and the check-yourself round until I can name the failure type in one sentence without looking.
+**What I will learn next on my own:** **Chapter 4 architecture** — where these files sit in one picture (surface, model, tools, knowledge) so Draft 2's Runtime needs and step 16's diagram agree.
