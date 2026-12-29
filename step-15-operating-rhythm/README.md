@@ -1,5 +1,7 @@
 # Step 15: The 10-80-10 Operating Rhythm
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 15` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Run one piece of Copperleaf's work through the rhythm every delegated job follows: you set the intent, scope, authority and checks (the first 10 percent), the worker plans and executes (the middle 80), and you review the evidence, correct and approve (the final 10). You do it for the weekly reminder run, find which of the three common failures each weak run shows, and add the review checks to the Role Contract.
@@ -192,6 +194,14 @@ These examples are made up. A marketing team gives its coordinator three jobs: i
 | ✅ Good | "First wave: the survey import and the brochure translation, side by side. The report waits for the import, and for my check of it. Import is right when its row count matches the survey tool's export; translation is right when a native speaker has read it; report is right when every figure traces to an imported row." | Each wait has a reason, each job has a check someone could do, and nothing starts before its input is checked |
 | ⚠️ Weak | The same split, but every job is "right when it looks complete" | The order is safe, but nobody can tell whether a result is right, so the final 10 percent has nothing to check against |
 | ❌ Failed | "All three at once, to save time." The report is built from last month's survey, because the new one hasn't been imported yet | It ran, but it didn't work: a dependency was missed, and the person approved the plan without asking what each job reads |
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what I did in the first 10 percent and in the last 10 percent. Then ask me what would have gone wrong if I had skipped one of them. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

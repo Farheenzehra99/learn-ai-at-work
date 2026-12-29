@@ -1,5 +1,7 @@
 # Step 05: Behind the Screen: A Safe Desk for the Work
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 05` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Learn what happens while the AI works, then set up a safe desk for Copperleaf's receivables work. You set up a Claude project with the right folder, instructions and access, decide what it may reach, add a second signature before anything leaves the company, and schedule one job (a draft list of payment reminders) to run while you are away, so it is ready, but not sent, when you return.
@@ -214,6 +216,14 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 - **Never on the list:** INV-4199 (disputed, 6.2); INV-4237 and INV-4238 (5 days overdue, not yet at the 7-day stage); and any invoice a payment cleared last week, including Westgate's INV-4197 and INV-4256, which PAY-9038 cleared once Rosa approved it in step 04. If INV-4197 is on your list at 36 days, your figures left out Rosa's decisions: use the checked copy in `start/figures.csv` (see Facts for this step) and run the list again.
 
 </details>
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the AI could reach before I set up this desk and what it can reach now. Then ask me for the one thing that must never leave Copperleaf without a second person, and how my set-up stops it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

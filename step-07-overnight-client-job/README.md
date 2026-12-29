@@ -1,5 +1,7 @@
 # Step 07: An Overnight Job for a Client
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 07` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Follow Nisha's first paid job in the book's second case, and hand over a bigger job to run while you are away. You set up a second Claude project that works on your GitHub fork in the cloud, so the job runs even with your computer off. Overnight, the AI prepares a statement and a draft reminder for every Copperleaf customer with an overdue invoice, and saves them on a branch of your fork. In the morning you review that branch and check every amount and every reminder against the ledger and the policy before anything is kept, and nothing is sent.
@@ -279,6 +281,14 @@ You logged these as you went, so this is one read of `work/morning-check.md`. Ev
 The nine statements: Harbourline (C001, **10,211.79**), Brickyard Bistro (C004), Morning Tide (C005), Pocket Espresso (C009), Riverside (C010), Westgate (C019), Maple Court (C024), Fig & Honey (C025) and Seven Bridges (C030). Brickyard's only overdue invoice is the disputed INV-4199, so its statement shows it "in dispute" and it gets no reminder (6.2). Morning Tide's only overdue invoice is 5 days late, so it gets a statement but no reminder (reminders start at 7 days); Harbourline's INV-4238 is also 5 days late. Fig & Honey's INV-4245 is only 2 days late and gets no reminder, though its older INV-4234 does. The reminder stages are the same as in [step 05's answer](../step-05-behind-the-screen/README.md#check-it): Harbourline's highest stage is the hold (INV-4141, 72 days), proposed by the Credit Controller for the Finance Manager to approve, with the Owner told the same day because its limit (25,000) is above 10,000 (4.3).
 
 </details>
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what I told the AI to do if it wasn't sure in the middle of the night. Then ask me how I decided that the pack was ready to release. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

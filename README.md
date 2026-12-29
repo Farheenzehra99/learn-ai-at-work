@@ -6,6 +6,11 @@
   <img src="assets/hero-light.png" alt="Put AI Workers to Work, the CCAO-F Bootcamp: brief the job, let Claude do it, check every claim, and have a person sign before anything leaves the company. For absolute beginners, no code needed." width="100%">
 </picture>
 
+> [!IMPORTANT]
+> **🧑‍🏫 You don't read this bootcamp like a book. The AI teaches it to you.**
+>
+> Fork this repo, clone your fork, open the folder in **Claude Code** or **OpenCode**, and say **hi**. The agent starts teaching by itself, from Step 00. It reads the files, tells you what to do next, explains it, asks you questions and checks your work. You follow its directions, answer its questions and make the decisions. **[How to use this bootcamp](#how-to-use-this-bootcamp-the-ai-teaches-you)** shows you how.
+
 **From absolute beginner to AI Worker manager.** Learn to delegate, verify and manage real work with Claude. No coding required · 27 practical steps · PCAO-F and CCAO-F preparation.
 
 **Competence first; the certificate follows.** Many AI courses teach you how to prompt. This bootcamp teaches you to delegate, manage, verify and govern AI-enabled work, and your exam preparation comes from doing that work, not in place of it.
@@ -65,6 +70,42 @@ That is the whole bootcamp in miniature: **hand over a job, then check what come
 4. **People stay responsible** for any decision that matters, and for anything that leaves the company.
 
 Ready for more? Step 00 sets up the tools you will use from Step 01 on.
+
+## How to use this bootcamp: the AI teaches you
+
+**You are not expected to read this repo line by line.** The step pages are written for your AI agent as much as for you. The agent reads them and teaches you, and you learn by talking with it and doing the work.
+
+**Start in four moves:**
+
+1. **Fork** this repo to your own GitHub account.
+2. **Clone** your fork to your computer with GitHub Desktop.
+3. **Open the folder** in Claude (the **Code** tab of Claude Desktop, or a thread in your Claude project) or in OpenCode. Open the whole `learn-ai-at-work` folder, not one step's folder.
+4. **Say `hi`.** That's all. The app needs one message from you to wake the agent, and any words will do. **The agent then starts Step 00 by itself.** You don't have to choose anything or know what to ask.
+
+Next time, open a new session and say `hi` again. The agent finds the step you are on and carries on from there. You can stop at any time, even in the middle of a step: the agent keeps your place in a small file, `LESSON-PROGRESS.md`. Commit it with your work, and your place comes with you to another computer. To go to a step of your choice, type `Teach me step 03`.
+
+| ❌ Not like this | ✅ Like this |
+| --- | --- |
+| Read every page from top to bottom, then try to begin | Open the folder, say `hi`, and let the agent begin |
+| Copy prompts one after another without knowing why | Let the agent explain each piece, ask "why?", and then tell it to go ahead |
+| Get stuck and search through the files | Tell the agent: "Explain that more simply", "Show me an example" or "I'm lost" |
+| Say yes to everything and let the AI do the work | Answer its questions in your own words, and check what it made |
+
+**What it sounds like** (an example, yours will be different):
+
+> **You:** Hi
+>
+> **Agent:** You finished step 02, so today is **step 03**: your first whole job for Copperleaf. Before we start: what would you check first in work that somebody else did for you?
+>
+> **You:** The totals?
+>
+> **Agent:** Good start. Where would you look to find out whether a total is right?
+
+**Your teacher asks the questions.** The agent does not lecture you. It asks, you answer in your own words, and it gives you a hint when you are wrong. From step 05, every step ends with a conversation called **Talk it through with your teacher**, before you commit.
+
+**What stays yours.** You make the decisions, you explain your work in your own words, and you commit and push it in GitHub Desktop. The agent never does these for you. When you need a page of the book, the agent tells you which one: the book is for reading, and the bootcamp is for doing.
+
+**Using ordinary chats on the free route?** A chat can't open your folder. Open the folder in [OpenCode](https://opencode.ai/desktop), which can run on a free model, and let it teach you while you do the jobs in your chats. Or paste a step's page into a chat and type: `Teach me this step, one small piece at a time. Ask me questions and wait for my answers. Don't show me the practice answers.`
 
 ## What you will be able to do
 
@@ -450,9 +491,9 @@ These are four different things. Finishing the bootcamp doesn't give you any cer
 
 ### How each step works
 
-1. **Read first.** Each step starts with a short **Learn first** list of book lessons. Read them before you begin. It ends with the book's **Check yourself** page for that section: do it on your own when you finish the step, record your score in each domain in `NOTES.md` (the checklist asks for it), and go back to any domain where you score low.
-2. **Open your Claude project's main chat** for the step, and read Copperleaf's ask.
-3. **Do the job with Claude**, pasting the step's prompts one at a time. Read what Claude plans before you let it start.
+1. **Open your Claude project's main chat** and type `Start a thread for step 05 and teach me the step there` (with your step's number). In the Code tab or in OpenCode, type `Teach me step 05`. Claude reads the step's page for you, tells you about Copperleaf's ask, and teaches you one piece at a time.
+2. **Read in the book when Claude points you to it.** Each step starts with a short **Learn first** list of book lessons. It ends with the book's **Check yourself** page for that section: do it on your own when you finish the step, record your score in each domain in `NOTES.md` (the checklist asks for it), and go back to any domain where you score low.
+3. **Do the job with Claude**, one prompt of the step at a time. Claude explains each one before it carries it out, or you paste it yourself. Read what Claude plans before you let it start.
 4. **Check the result** before you keep it, using the step's checks.
 5. **Answer the practice questions:** 10 to 17 short work scenarios in the style of the CCAO-F 1.1 exam. Answer each one on your own before you see its answer: the [practice-questions skill](docs/practice-questions.md) shows them one at a time, gives no help until you answer, then explains the answer and takes your questions (or answer them without any AI, on [the step's own page](https://panaversity.github.io/learn-ai-at-work/practice/), where a case stays on the screen beside its questions, or on paper). Each answer names the book section to read for a miss.
 6. **Optional: repeat it in ChatGPT** and compare the two. Skip it if you are working only in Claude, as we recommend.

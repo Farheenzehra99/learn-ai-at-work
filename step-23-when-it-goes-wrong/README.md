@@ -1,5 +1,7 @@
 # Step 23: When the Worker Goes Wrong
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 23` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Diagnose a failed run from its record, fix one thing and make the fix last, then show that the method travels outside receivables. The bootcamp gives you a Copperleaf run that went wrong, in this step's [`failed-run/`](failed-run/) folder: you stop it, read its record, find where the failure lives (the brief, the inputs, the tools and permissions, the capacity, or the task's fit), fix the cheapest cause first, rerun it, and change the workflow so it can't happen again. You finish with the complete Role Contract and a short transfer challenge in another field. This step ends milestone 5.
@@ -228,6 +230,14 @@ This is step 24's instructions 1 and 2, done now, while this step's fix is fresh
 3. Fix each gap yourself, or by asking Claude for that one change, and mark it fixed in the list. Every concept the worker will use must be stable and approved. `Log:` each fix.
 
 Don't write or commit the review contract yet: step 24 does that, before the run, in class or at home.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me where the failure lived and which line of the record told me. Then ask me why my fix will still work next month. Don't tell me the cause if I have it wrong: give me a hint. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

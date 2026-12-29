@@ -1,5 +1,7 @@
 # Step 16: The Architecture in One Picture
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 16` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Name the parts of a governed AI Worker and decide which ones Copperleaf must own. You draw the Receivables Worker's layers (what knows, what remembers, what tracks where the work stands, what acts, what executes and what connects), mark which layers Copperleaf rents from Anthropic or OpenAI and which knowledge, policies, state and records it owns, and name them in the Role Contract. This step ends milestone 3.
@@ -164,6 +166,14 @@ Help me finish step-16-architecture/NOTES.md, in the layout of docs/notes-templa
 - [ ] **Honest about gaps.** Where a layer doesn't really exist yet (for example, a DSoR), the map says so.
 - [ ] **The move test is checked.** Every "keep" has a path in your repo, and you checked the ones you weren't sure of, including your project instructions and skills.
 - [ ] **Draft 3 is logged** in the contract's change log.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name one piece of Copperleaf's information at a time and ask me which layer it belongs to. Then ask me what the company would lose if it changed its AI provider tomorrow. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -2,6 +2,9 @@
 
 This guide is for students who take the bootcamp [Put AI Workers to Work](../README.md) in a class with an instructor. Use it once, at the start of the semester: **[Start here](#start-here-at-the-start-of-the-semester)** sets everything up. Each week after that, go to **[Your class, week by week](classes/README.md)**, the page with every class's workspace. This guide then explains how the bootcamp and the classes work, lists all 13 classes, and ends with grading, help and the rules. You learn by doing: in every class you hand Claude real work for Copperleaf Supply, the bootcamp's client, and check what comes back.
 
+> [!IMPORTANT]
+> **🧑‍🏫 The AI teaches this bootcamp. You don't read it like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`: your agent starts teaching by itself, from Step 00. It reads the step pages, gives you directions, asks you questions and checks your work ([how to use this bootcamp](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)). In class your instructor teaches beside it. At home, your agent is your teacher.
+
 ## Start here: at the start of the semester
 
 **Two pages, two jobs.** Use this guide **once, at the start of the semester**, to set everything up and to understand how the bootcamp works. After that, go each week to **[Your class, week by week](classes/README.md)**: it has every class's workspace (the reading before it, today's prompts and the home work), when to submit, the two skills and where to get help. Bookmark it.
@@ -184,7 +187,7 @@ The top row is set up once, in class 1. The bottom row repeats for every step, a
 **Then, for every step:**
 
 1. **Sync.** On your fork's GitHub page click **Sync fork → Update branch**, then **Fetch origin** and **Pull origin** in GitHub Desktop, so you have the latest version of the bootcamp.
-2. **Open your Claude project's main chat** for the step, and paste the step's prompts one at a time. Its coordinator starts a thread for the work. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
+2. **Open your Claude project's main chat** for the step, and type `Start a thread for step 05 and teach me the step there` (with your step's number). Its coordinator starts the thread, and Claude goes through the step's prompts with you, one at a time. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
 3. **Check the work** against Copperleaf's files, using the step's checks.
 4. **Read the changes in GitHub Desktop.** Every changed file is listed with what changed, line by line. Open any sheet, document or slide file the job made.
 5. **Commit and push.** Write a short summary, click **Commit to main**, then **Push origin**.

@@ -1,5 +1,7 @@
 # Step 01: What AI Actually Is
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 01` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Find out what an AI actually is, and why it can sound right and be wrong. You see the tokens it reads, ask Claude Copperleaf questions with and without the files and the web, watch a chat remember and a new one forget, log where each answer came from, name what went wrong with four properties, then choose which model to use for which job.

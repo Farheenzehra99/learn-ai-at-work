@@ -1,5 +1,7 @@
 # Step 27: Timed Practice and Booking
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 27` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners in Claude. Expect small changes.
 
 The last exam-preparation step, and the last step of the bootcamp. You plan exam day, sit the book's [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/) again against the clock, and check it against its readiness gate: two sittings in a row at 85 percent or better overall, with no domain below 75 percent. The gate tells you when to book the exam; you finish the bootcamp whether or not you have met it yet. Because those sittings reuse the same questions, you then sit two final rehearsals: two 70-question mocks built to CCAO-F 1.1's own blueprint, on questions you have never seen. Then you decide, from the evidence, which exam to book and when.
@@ -125,6 +127,14 @@ Give ChatGPT your `exam-plan.md` and ask it what it would change. `Log:` whether
 - [ ] **The mocks were unseen and honest.** You saw each mock's questions only when you sat it, in one timed sitting (in the practice-questions skill's mock mode, or on paper with no AI app open), at least three days apart; it was marked against its `answers.md`; and you checked against the book any key you disagree with.
 - [ ] **The plan is yours.** `exam-plan.md` names your own checkpoints and weak spots, not general advice.
 - [ ] **No exam question left the exam.** No prompt in `prompts.md` contains a sample exam question.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what my scores say about whether I am ready, and what they can't say. Then ask me why I missed the questions I missed: knowledge, reading or time. Don't open the mocks or the sample exam. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

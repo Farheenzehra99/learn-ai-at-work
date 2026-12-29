@@ -1,5 +1,7 @@
 # Step 26: Revise Your Weak Domains
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 26` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners in Claude. Expect small changes.
 
 The second exam-preparation step. Step 25 measured where you stand; this step raises your weakest domains on purpose. You turn the book sections behind your missed questions into a revision plan by skill, using [Appendix C's map of the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills). For each weak skill you re-read the lesson, do its practice again in Claude, and redo the chapter's Check yourself round. Then you write practice questions on those skills, check every answer key against the book, and drill the exam's pace of about 1 minute 43 seconds a question. Last, everyone does a live drill of Claude's features: choosing the right one for a job, and finding which layer of a project changed an answer.
@@ -146,6 +148,14 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 - [ ] **The drill was timed.** `pace-drill.md` has a time for every block of five.
 - [ ] **The features were used, not described.** Each of the six jobs in `feature-drill.md` was done live (or is marked *simulated*), and the layer table records what you actually saw after each change.
 - [ ] **No exam question left the exam.** No prompt in `prompts.md` contains a sample exam question.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Choose one of my weak skills and have me teach it to you with an example from Copperleaf. Then ask me for a case where the opposite choice would be right. Don't open the sample exams or the mocks. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 11: AI Fluency: The 4Ds
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 11` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Practise the four skills of working with AI: Delegation, Description, Discernment and Diligence. Before you hand over Copperleaf's weekly reminder job, you write a 4D plan for it: what to delegate, how to describe it, how you will judge the result, and what you stay responsible for. Then you run the job and compare what happened with your plan.
@@ -161,6 +163,14 @@ You logged these as you went, so this is one read of `work/my-checks.md` and `wo
 The list should be the same as step 05's: **12** invoices, **14,795.91**, with the stages in [step 05's answer](../step-05-behind-the-screen/README.md#check-it). The three jobs: 1 is automation, 2 is augmentation, 3 is agency.
 
 </details>
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which part of the reminder job I didn't delegate, and why. Then ask me where my plan and what really happened were different. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

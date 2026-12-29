@@ -1,5 +1,7 @@
 # Step 06: A Second Opinion and the Human Check
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 06` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Work the way Nisha does in the book's first case. Claude drafts a Copperleaf memo for the bank and grades its own work in rounds against a goal you set, a second AI (ChatGPT, or a fresh Claude chat) reviews it as a second opinion, and you check every fact against Copperleaf's files before it is used. This is the Dr. Gilsdorf method in full. Last, you make the checked summary into a doc and save the PDF copy the bank would get. You see what each reviewer catches, and why the last check is always a person's.
@@ -213,6 +215,14 @@ You recorded these as you went, so this is one read of `work/rounds.md`, `work/c
 The figures come from step 04: **36,878.25** owed in all, **17,765.64** overdue (1 to 90 days), with INV-4199's **1,084.06** on its own line as disputed. The largest single exposure is **Harbourline Hotels Group**, **10,211.79** (the Step 00 figure), against a credit limit of **25,000**. On late accounts, section 4.1 puts an account on hold when any invoice is more than 60 days overdue (Harbourline's INV-4141 is at 72 days), and because Harbourline's limit is above 10,000, section 4.3 says the Owner is told the same day. Section 5.1 gives the reminder schedule. A summary that rounds a figure, puts the disputed invoice in a band, quotes Appendix A's superseded rules or leaves out the 4.3 point has something to fix.
 
 </details>
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me which comment from the second AI I accepted, which I refused and why. Then ask me what I checked against the files that no AI could check for me. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

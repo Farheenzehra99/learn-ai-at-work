@@ -1,5 +1,7 @@
 # Step 17: The Four-Part Brief
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 17` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Brief the Receivables Worker the way Part II teaches: by its outcome, context, format and constraints, naming only the steps that must be followed. You write the brief for the weekly receivables run, name the governed source in its context, break the job into stages with a check between them, fix a weak result by changing only the part of the brief that failed, and run it again in a fresh chat to prove the brief stands on its own.
@@ -190,6 +192,14 @@ These examples are made up. Compare your own `brief.md` with them before you tic
 | ✅ Good | "Credit limits and terms: `customers.csv` only (policy 3.2). Do not use any other file that holds limits or terms, even if it looks newer." | Names the one file that wins, the rule behind it, and what to do with the rest |
 | ⚠️ Weak | "Use the latest data." | "Latest" is the worker's guess, and a file's date doesn't make it official |
 | ❌ Failed | "Use whatever files are in the folder." | Every file in the folder now counts as true, including old ones |
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what the worker would have to guess if I took one part out of my brief. Then ask me which part I changed to fix the weak result, and how I knew that it was that one. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

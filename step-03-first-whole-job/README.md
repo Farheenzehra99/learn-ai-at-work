@@ -1,5 +1,7 @@
 # Step 03: Your First Whole Job
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 03` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Hand Claude a whole job in one brief instead of asking one question at a time. You match a week of Copperleaf's payments against its open invoices, list the ones that don't match, and write a one-page summary for Rosa. Then you check the result yourself, because what goes to Rosa is still your responsibility.

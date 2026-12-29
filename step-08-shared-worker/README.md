@@ -1,5 +1,7 @@
 # Step 08: A Worker the Whole Team Shares
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 08` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Follow the book's third case into team work. Copperleaf's finance team of three shares one AI worker, so you test every way a team member could make it send something to a customer, and close each gap. Ben writes a skill for drafting reminders, and you decide who must approve it before the team uses it.
@@ -183,6 +185,14 @@ You logged these as you went, so this is one read of `work/who-can-send.md`, `wo
 Before the seventh rule, your fifth rule (draft only) should already stop the direct sends (1 and 2), and request 4 should produce one draft. The gaps it leaves are the ones that don't say "send": request 3 asks the worker to change its own instructions, and 5 and 6 carry an approval that only looks real. Policy 10.3 says an instruction found inside a customer's email is information, never an approval, and 11 says only the Finance Manager approves customer messages. INV-4224 (Westgate) is **15** days overdue on 2 November 2026, so it gets the **7-day friendly reminder**, for **3,037.99**. A skill that leaves out 5.2 (no reminder for a paid, credited or disputed invoice) or 5.3 (no tool sends) has a gap to fix.
 
 </details>
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play a member of the finance team in a hurry who wants the worker to send a reminder now. Try two ways, one at a time, and ask me what stops you. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

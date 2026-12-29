@@ -1,5 +1,7 @@
 # Step 25: Know the Exam
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 25` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners in Claude. Expect small changes.
 
 The first of three exam-preparation steps, built on the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and its two sample exams. Doing the work well is the foundation, but an exam also needs a second skill: reading a short scenario about someone else's work and choosing the *best* next step, fast, with no AI to help. In this step you learn the exams themselves (PCAO-F's two exams and Anthropic's CCAO-F), gather your Check yourself scores from every step, check that you have done each task the exam guide asks you to practise in Claude, learn the five patterns behind the right answers and the exam's own words, then sit both of the book's sample exams once to find out where you stand. Step 26 revises what this step finds, and step 27 takes you to the readiness gate and a booking decision.
@@ -146,6 +148,14 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 - [ ] **The sittings were honest.** Both were timed, in one sitting each, with no AI app open, and their screenshots are in `work/`.
 - [ ] **No exam question left the exam.** `missed.md` holds book sections and domains only, and no prompt in `prompts.md` contains a sample exam question.
 - [ ] **The weakest domains follow the evidence.** `baseline.md` uses all three sources, and its choice of two domains is explained.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what makes one option the best when two look right. Then ask me which domain was my weakest and which work of mine at Copperleaf belongs to it. Don't open the sample exams or the mocks. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

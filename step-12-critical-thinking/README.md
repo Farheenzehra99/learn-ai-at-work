@@ -1,5 +1,7 @@
 # Step 12: Critical Thinking and Judgment
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 12` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Practise the judgment that stays yours when AI writes the first draft. Harbourline Hotels Group has invoices more than 70 days overdue and asks Copperleaf to keep delivering. With the AI's help, you write Rosa and Amira a decision note: the recommendation, its evidence and assumptions, the traps you checked for, what would change the answer, and who decides. This step ends the milestone that PCAO-F's first exam tests, so you also sit the book's Basic Concepts sample exam.
@@ -206,6 +208,14 @@ Help me finish step-12-critical-thinking/NOTES.md, in the layout of docs/notes-t
 A defensible note recommends the hold now, with a route to lift it once a written plan is signed, and names the decider: Rosa, the Finance Manager, approves the hold and is the only one who may lift it (4.3, 4.4), and Amira, the Owner, is told the same day. Recommending that deliveries carry on without a written plan is a choice you may make, but the note must say it departs from the policy.
 
 </details>
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play Harbourline's manager and push me to keep delivering. Then ask me which part of my note is evidence, which part is an assumption and what would change my mind. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

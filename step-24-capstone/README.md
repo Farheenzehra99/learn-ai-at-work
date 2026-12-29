@@ -1,5 +1,7 @@
 # Step 24: Capstone: A Delegated Job You Can Prove
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 24` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Bring everything together on one real job, the way the book's Part II capstone does. For Copperleaf's receivables work (or a task from your own role, rebuilt with made-up data), you write the Four-Part Brief, answer from your own KSoR, keep the worker inside its Authority Envelope, and write the review contract before you delegate. You run the job in Claude (and, if you like, in ChatGPT), review the result against the contract and trace every claim. Steps 25 to 27 then get you ready for the exam. This is your evidence for the book's portfolio milestone A, Manager.
@@ -171,6 +173,14 @@ These examples are made up and show no Copperleaf figures. Compare your own `aud
 | ✅ Good | "Evidence: Meets (2). I recomputed the total, the overdue total and the two hold triggers from the source files (`review.md`, Recompute). One reminder stage was wrong in the run; I caught it, and its verdict is *requires revision*, not *ready to use*." | Scores itself on evidence, and a caught error counts in its favour |
 | ⚠️ Weak | "Evidence: Meets (2). Everything was checked carefully." | No evidence to look at, so a grader can't agree |
 | ❌ Failed | "Evidence: Exceeds (3)." while `review.md` marks figures confirmed that were never recomputed | A grader who finds that scores evidence Not yet (1), and one Not yet fails the capstone, because every criterion needs at least Meets |
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Play Rosa. Ask me how I know that the result is right, what the worker was not allowed to do and what I would change next time. Don't accept "I checked it" without the evidence. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

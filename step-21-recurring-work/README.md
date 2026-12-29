@@ -1,5 +1,7 @@
 # Step 21: Work That Runs Without You
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 21` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Decide which receivables work should run without you, and govern it. You set up two recurring jobs, a Monday aged-debt report on a schedule and a check that starts when a payment arrives that matches no invoice, each with its trigger, inputs, limits and the person who checks it. You also decide what the worker may do unasked, explain to the team what runs and who still checks, and carry one job from question to plan: a researched, checked plan for Amira on how Copperleaf could get paid faster.
@@ -231,6 +233,14 @@ Help me finish step-21-recurring-work/NOTES.md, in the layout of docs/notes-temp
 - [ ] **The runs kept to their branches.** *Cloud run only.* Each branch's **History** shows changes only in `work/runs/` and `work/case-file.md`, your fork's `main` has no commit from a run, and no pull request was opened.
 - [ ] **Initiative stays inside the envelope.** No rung in `initiative.md` is higher than the Authority Envelope allows.
 - [ ] **The plan's figures are checked.** Each figure matches one you checked before or was worked out by you with a spreadsheet sum, and every quoted sentence was found on its page.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me what starts each of my two jobs and who looks at the result. Then ask me how I would find out that a job had stopped running. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

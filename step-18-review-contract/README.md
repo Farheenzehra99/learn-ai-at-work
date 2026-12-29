@@ -1,5 +1,7 @@
 # Step 18: The Review Contract
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 18` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Write the checks before you delegate, then hold the result to them. You agree a review contract for the weekly receivables run before it starts, run it, and apply the four checks: you recompute the numbers a decision depends on, trace every claim to its source, match every item, and compare the same fact everywhere it appears. Anything that cites nothing is treated as a warning. Last, you ask Claude's research feature what the law and common practice say about charging interest on late payments, and check every citation it gives before Rosa may rely on it.
@@ -196,6 +198,14 @@ These examples use a made-up customer, "Example Deli" (`C099`), that is **not in
 | --- | --- | --- |
 | ✅ Good | `review-contract.md` committed first, then `work/run/`, then `review.md` | The checks were fixed before anyone saw the result, so they couldn't be bent to fit it |
 | ❌ Failed | `work/run/` committed first, the contract an hour later | However good the contract is, it was written after the result. Run the job again after the contract is committed |
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me why I wrote the checks before I saw the result. Then ask me which check would catch a wrong total, and which would catch a true number from the wrong place. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

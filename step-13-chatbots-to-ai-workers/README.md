@@ -1,5 +1,7 @@
 # Step 13: From Chatbots to AI Workers
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 13` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 See Copperleaf's receivables work the way Part I of the book sees it. You place each receivables job on the ladder of interaction, from a single answer to a role held every week, then write five short briefs for jobs on the ladder, run each one, check it, and hand one real task off to run on its own in your app.
@@ -205,6 +207,14 @@ Help me finish step-13-chatbots-to-ai-workers/NOTES.md, in the layout of docs/no
 For the briefs with one right answer: the credit limits in `customers.csv` add up to **198,500**; the overdue sheet matches step 04 (**17,765.64** across eight customers); the invoices due from 2 to 6 November are INV-4247 (**50.50** left after its part payment) and INV-4251 (**818.52**), **869.02** in all; and the Westgate remittance covers INV-4197 and INV-4256, **2,838.61**.
 
 </details>
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name four jobs from Copperleaf, one at a time, and ask me where each belongs on the ladder. Then ask me why more freedom isn't always better. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

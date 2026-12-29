@@ -1,5 +1,7 @@
 # Step 14: The Role Contract
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 14` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Describe the AI Worker that Copperleaf needs as a role, not a tool. You write the first one-page Role Contract for Copperleaf's Receivables Worker: its mission, its responsibilities, its authority, its tools, the knowledge it uses, and the person accountable for it. You will refine this contract in almost every step that follows.
@@ -169,6 +171,14 @@ These examples are made up. They show the standard of a line in a Role Contract,
 | ✅ Good | "Owner: Rosa, Finance Manager." and "Reminder emails: draft only. A person reads and sends each one (policy 5.3). Stop and ask Rosa if the customer has said the invoice is wrong." | A named person, a rung, the rule it rests on, and when the worker must stop. Each part can be tested against what the worker did |
 | ⚠️ Weak | "Owner: the finance team." and "Handles reminders carefully." | Nobody in particular answers for it, and "carefully" can't be tested, so nobody can tell whether the worker kept to it |
 | ❌ Failed | "Sends reminders automatically once an invoice is 7 days overdue." | An outward action above draft, which breaks policy 5.3 however well the emails are written |
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Read my Role Contract as somebody who wants to misuse it. Ask me about one gap in it. Then ask me who answers for the worker's mistakes, and why it can't be the worker. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

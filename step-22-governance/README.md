@@ -1,5 +1,7 @@
 # Step 22: Governance and Responsible Use
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 22` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Decide what the Receivables Worker should and should not do, and what may never go into it. You rate each proposed use as appropriate, appropriate with review or inappropriate, checking it against the vendors' usage policies, set the rules for customer and bank data (de-identified before upload), name who owns, approves and removes each piece of knowledge, and mark the points where a person must sign before anything leaves Copperleaf.
@@ -234,6 +236,14 @@ Read step-24-capstone/work/capstone-plan.md. Then read my newest Authority Envel
 Check two lines of the list yourself: open the file each one names and find the words with Ctrl+F (Cmd+F on a Mac). `Log:` both. Fix nothing yet: step 23 may change the brief, and checkpoint 3 settles the list.
 
 **Using your own role?** Instead of the gap list, draft your task's brief and five KSoR concepts in `step-24-capstone/work/`, with the own-role prompt in step 24's instruction 1, and stop there.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name one possible use at a time and ask me whether it is appropriate, appropriate with review or inappropriate. Ask me each time for the fact that decides it. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

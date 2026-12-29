@@ -1,5 +1,7 @@
 # Step 04: One Job, Three Deliverables
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 04` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Turn one set of checked figures into the three things a business uses: a sheet, a one-page memo and five slides. You make them as Claude **artifacts**, improve them with Claude, save a copy of each in your folder, and teach your Worker to keep every figure straight.

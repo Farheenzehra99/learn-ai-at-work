@@ -1,5 +1,7 @@
 # Step 09: One Setup for the Month-End
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 09` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Follow the book's fourth case. Copperleaf's month-end receivables report takes two days of copying between files. You join the features you already use (a project, a skill, and a small script that Claude writes and you check by its results, not by reading it) into one setup, run it for October, and check the report before Rosa sees it. This step ends the first milestone.
@@ -195,6 +197,14 @@ These examples are made up and show no Copperleaf figures. Compare your own file
 | ✅ Good | "Fresh-thread test: ran the skill in a new thread. Total open, every band, the disputed total and the hold list match run 1 line by line (table below). Correction test: added one confirmed row; only that invoice, its band, the total open and the unallocated total changed, each by the same amount. Rosa read both tests and approved on 2 November." | Each test says what was run, what was compared, and what was found, and the approval comes after the evidence |
 | ⚠️ Weak | "Tested in a new thread, works. Rosa approved." | No comparison is shown, so the approval rests on a claim |
 | ❌ Failed | The correction run also changed a band it shouldn't have, and the file still says "approved" | A test that fails must stop the approval. Fix the setup, run both tests again, then ask |
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me how I know that the script is right when I can't read its code. Then ask me what I would check first if November's report looked wrong. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

@@ -1,5 +1,7 @@
 # Step 10: The Big Picture: From Chatbot to AI Worker
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 10` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Step back and see where the work you did in steps 3 to 9 fits in the bigger change the book describes. You redo one piece of Copperleaf's Monday work three ways, the way the Preface shows Maria's invoices: as a chatbot question, as a delegated task, and as a standing responsibility with rules. Then you write Amira a one-page briefing: where Copperleaf stands on the ladder of interaction and the five horizons, what the next rung would ask of it, and which claims about AI products are dated, as the Preface insists. You finish by choosing your own route through the book, the four exams and the ways to earn.
@@ -149,6 +151,14 @@ You logged these as you went, so this is one read of `work/my-checks.md`. Every 
 - [ ] **"Where Copperleaf is today" is true.** Every item points to a file you made in steps 3 to 9, and you opened two.
 - [ ] **One page, plain words.** You read it as Amira, and every word she would have asked about is gone or explained.
 - [ ] **Your route is yours** (if you did instruction 6): `NOTES.md` has it in your own words, as you answered.
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Ask me to explain the difference between a question, a task and a responsibility, with one example of each from Copperleaf. Then ask me to defend one claim in my brief to Amira. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 

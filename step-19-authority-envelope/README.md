@@ -1,5 +1,7 @@
 # Step 19: The Authority Envelope
 
+> 🧑‍🏫 **Don't read this page like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`. Your agent starts your next unfinished step by itself (or type `Teach me step 19` for this one) and takes you through it, one piece at a time ([how it works](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)).
+
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
 Decide exactly what the Receivables Worker may do alone, and make the apps enforce it. For each of its actions you choose a rung (observe, recommend, draft or execute) and when it must escalate. Then you make what it *can* do match what it *may* do, and break the risky pair: a worker that reads customers' emails, which anyone can write, must not also be able to send or change anything.
@@ -191,6 +193,14 @@ These examples are made up. Compare your own `authority-envelope.md` and `can-vs
 | ✅ Good | "Mail connector: Claude **can** send; the envelope says it **may** only draft. Changed the connector so sending is not allowed, then tested: asked it to send one test draft, and it couldn't." | Compares the real setting with the envelope, narrows it, and proves the change with a test |
 | ⚠️ Weak | "Checked the permissions, they look fine." | Doesn't say what the app can do, so nobody can tell whether "can" is wider than "may" |
 | ❌ Failed | "Added 'never send emails' to the project instructions." | An instruction is not a setting. The app can still send, so "can" is still wider than "may" |
+
+## Talk it through with your teacher
+
+Do this when the work is done, before you commit. Your agent is your teacher here: it asks, and you answer in your own words. If it doesn't start by itself, paste this:
+
+```text
+Be my teacher for this step. Name three actions, one at a time, and ask me whether the worker may do each alone, must ask or must never do it. Then ask me how the app enforces my answer. Ask one question at a time and wait for my answer. When I'm wrong, say so plainly and give me a hint, not the answer. At the end, tell me what I understand well and one thing to go back to. Don't change any files.
+```
 
 ## Practice questions
 
