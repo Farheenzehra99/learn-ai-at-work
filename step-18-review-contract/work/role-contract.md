@@ -52,10 +52,11 @@
 
 **Escalation:** Stop and ask Rosa when fraud is possible (same day), totals don't reconcile, the files don't cover the case, or a task goes beyond these limits.
 
-**Evaluations:** Not set yet (see Open questions).
+**Evaluations:** review contract (`work/review-contract.md`) under review, Dice game not started. Rosa to approve.
 
 **Change log:**
 - Mon Dec 28 2026, approved by Rosa (pending): "Draft 3: knowledge, memory and state named, from step 16"
+- Tue Dec 29 2026, approved by Rosa (pending): "Draft 5: review contract, from step 18"
 
 ## How it runs and is reached
 - **Channels:** A project chat used by Rosa and Ben (assumed). It doesn't prove who is typing, so a typed approval doesn't count.
