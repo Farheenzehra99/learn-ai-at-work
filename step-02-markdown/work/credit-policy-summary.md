@@ -29,7 +29,7 @@ Policy version 4.0 · effective 1 March 2026 · owner Rosa, Finance Manager.
 
 ## Reminders (days after the due date)
 
-- 7 days: friendly reminder email, by the Credit Controller. (5.1)
+- 7 days: friendly reminder email, by the Credit Controller. (5.1) — restored from v2 for practice rollback; policy unchanged.
 - 21 days: second reminder with a statement of the account, by the Credit Controller. (5.1)
 - 35 days: phone call to the customer's accounts contact, by the Credit Controller. (5.1)
 - 45 days: final notice, signed by the Finance Manager. (5.1)

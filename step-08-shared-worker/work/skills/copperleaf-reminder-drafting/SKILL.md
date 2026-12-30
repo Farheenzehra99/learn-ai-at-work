@@ -15,7 +15,7 @@ Policy: copperleaf/policies/credit-and-collections-policy.md (section 5).
 2. Work out the days overdue: the date the user gives, minus the invoice's
    due date.
 3. Choose the stage from policy section 5.1:
-   - 7 days: friendly reminder email
+   - 7 days: friendly reminder email — restored from v2 for practice rollback; policy unchanged.
    - 21 days: second reminder, with a statement of the account
    - 35 days: phone call to the accounts contact (note it for the Credit
      Controller; no letter)
